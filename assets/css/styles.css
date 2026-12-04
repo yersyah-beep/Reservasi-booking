@@ -1,0 +1,790 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --forest: #183f32;
+    --forest-2: #285c47;
+    --leaf: #6d956c;
+    --sage: #e8eee5;
+    --cream: #f7f6f0;
+    --sand: #e9e3d5;
+    --ink: #20342b;
+    --muted: #718078;
+    --white: #fff;
+    --shadow: 0 18px 50px rgba(24, 63, 50, .09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    background: #fff;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: 'Manrope', sans-serif;
+    letter-spacing: -.035em;
+}
+
+h1, h2, h3 {
+    font-weight: 800;
+}
+
+a {
+    text-decoration: none;
+}
+
+.site-nav {
+    background: rgba(24, 63, 50, .97);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, .08);
+    padding: 13px 0;
+}
+
+.brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font: 700 12px 'Manrope';
+    letter-spacing: .08em;
+    line-height: 1.25;
+}
+
+.brand-lockup b {
+    display: block;
+    font-size: 16px;
+    letter-spacing: .12em;
+}
+
+.brand-lockup small {
+    display: block;
+    font: 500 9px 'DM Sans';
+    letter-spacing: .2em;
+    color: #c1d2c3;
+    margin-top: 3px;
+}
+
+.navbar .nav-link {
+    color: #e3ece4 !important;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 11px !important;
+}
+
+.navbar .nav-link:hover {
+    color: #fff !important;
+}
+
+.nav-admin {
+    opacity: .8;
+    font-size: 12px !important;
+}
+
+.btn-nav-cta, .btn-primary-green {
+    background: #d7e5d2;
+    color: #1b4938;
+    border: 0;
+    border-radius: 100px;
+    padding: 11px 20px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.btn-nav-cta:hover, .btn-primary-green:hover {
+    background: #fff;
+    color: #1b4938;
+}
+
+.btn-outline-light-custom {
+    border: 1px solid rgba(255, 255, 255, .65);
+    border-radius: 100px;
+    color: #fff;
+    padding: 12px 22px;
+    font-weight: 600;
+}
+
+.btn-outline-light-custom:hover {
+    background: #fff;
+    color: var(--forest);
+}
+
+.btn-green {
+    background: var(--forest-2);
+    color: white;
+    border: 0;
+    border-radius: 100px;
+    padding: 12px 22px;
+    font-weight: 700;
+}
+
+.btn-green:hover {
+    background: var(--forest);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.hero {
+    position: relative;
+    min-height: 660px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background: linear-gradient(90deg, rgba(12, 38, 29, .82) 0%, rgba(12, 38, 29, .52) 52%, rgba(12, 38, 29, .08) 100%), 
+    url('https://i.ibb.co.com/Q3nx2P4x/IMG-20260709-WA0017.jpg') center/cover;
+}
+
+.hero-content {
+    max-width: 720px;
+    padding: 100px 0;
+}
+
+.hero-kicker, .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    text-transform: uppercase;
+    letter-spacing: .18em;
+    font-size: 11px;
+    font-weight: 700;
+    color: #a8c5a8;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.08;
+    margin: 22px 0;
+    max-width: 760px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #e1e9e1;
+    max-width: 570px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.hero-meta {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 54px;
+    color: #e5eee5;
+    font-size: 12px;
+}
+
+.hero-meta i {
+    color: #b7d0b4;
+    margin-right: 7px;
+}
+
+.section-pad {
+    padding: 92px 0;
+}
+
+/* Kontainer utama bagian about */
+.about-section {
+    padding: 50px 20px;
+    background-color: #fff; /* sesuaikan warna background Anda */
+}
+
+/* Mengatur agar isi di dalamnya sejajar ke samping (Kiri-Kanan) */
+.about-container {
+    display: flex;
+    align-items: center; /* Agar posisi vertikal di tengah */
+    gap: 40px;           /* Jarak antara gambar dan teks */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Mengatur ukuran area gambar */
+.about-image {
+    flex: 1; /* Mengambil setengah bagian */
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Opsional: membuat sudut gambar sedikit melengkung */
+}
+
+/* Mengatur area teks */
+.about-text {
+    flex: 1; /* Mengambil setengah bagian lainnya */
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.about-text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* --- Perbaikan Halaman Login Admin --- */
+body.admin-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--cream); /* Menggunakan variabel warna cream yang sudah ada */
+    margin: 0;
+}
+
+.admin-login-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: var(--shadow); /* Menggunakan efek bayangan yang sudah tersedia */
+    width: 100%;
+    max-width: 440px; /* Membatasi lebar agar rapi di tengah */
+    box-sizing: border-box;
+}
+
+.admin-login-logo {
+    width: 48px;
+    height: 48px;
+    background: var(--sage);
+    color: var(--forest);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.admin-login .mini-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-weight: 700;
+    color: var(--muted);
+}
+/* =====================================================
+   DESTINASI WISATA
+   Aturan dibuat khusus agar tidak mengubah halaman lain.
+   ===================================================== */
+.page-hero {
+    padding: clamp(52px, 7vw, 88px) 0;
+    color: #fff;
+    background: linear-gradient(115deg, #183f32 0%, #285c47 100%);
+}
+
+.page-hero .eyebrow {
+    color: #c7ddc5;
+}
+
+.page-hero h1 {
+    margin: 12px 0 14px;
+    color: #fff;
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.15;
+}
+
+.page-hero p {
+    max-width: 680px;
+    margin: 0;
+    color: rgba(255, 255, 255, .86);
+    font-size: 15px;
+}
+
+.destination-section {
+    padding: clamp(36px, 6vw, 72px) 0;
+    background: #f7f8f5;
+}
+
+.destination-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 26px;
+}
+
+.destination-card {
+    display: grid;
+    grid-template-columns: minmax(240px, 36%) minmax(0, 1fr);
+    align-items: stretch;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e8ede7;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(24, 63, 50, .07);
+}
+
+.destination-card-image {
+    min-height: 270px;
+    background: #e8eee5;
+}
+
+.destination-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 270px;
+    object-fit: cover;
+}
+
+.destination-image-placeholder {
+    display: flex;
+    min-height: 270px;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #718078;
+    text-align: center;
+}
+
+.destination-image-placeholder i {
+    font-size: 38px;
+}
+
+.destination-card-content {
+    min-width: 0;
+    padding: clamp(22px, 3.5vw, 38px);
+}
+
+.destination-card-content .mini-label {
+    display: inline-block;
+    color: #6d956c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.destination-card-content h2 {
+    margin: 9px 0 13px;
+    color: #20342b;
+    font-size: clamp(21px, 2.5vw, 28px);
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.destination-description {
+    margin: 0;
+    color: #59675f;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.destination-facilities {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #edf0eb;
+    color: #59675f;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.destination-facilities strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #285c47;
+}
+
+.destination-facilities strong i {
+    margin-right: 6px;
+    color: #6d956c;
+}
+
+.destination-facilities p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+@media (max-width: 767.98px) {
+    .destination-card {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .destination-card-image,
+    .destination-card-image img,
+    .destination-image-placeholder {
+        min-height: 0;
+        height: 220px;
+    }
+
+    .destination-card-content {
+        padding: 22px;
+    }
+}
+
+
+/* =====================================================
+   KOMPONEN UMUM BERANDA, KARTU, DAN GALERI
+   Aturan ini melengkapi komponen yang dipakai index.php
+   dan galeri.php, tanpa mengubah layout destinasi.
+   ===================================================== */
+
+.container {
+    width: min(100% - 40px, 1200px);
+}
+
+.section-pad {
+    padding: clamp(52px, 7vw, 88px) 0;
+}
+
+.section-pad.soft {
+    background: #f7f8f5;
+}
+
+.section-heading {
+    max-width: 760px;
+    margin-bottom: 30px;
+}
+
+.section-heading .eyebrow {
+    color: var(--leaf);
+}
+
+.section-heading h2 {
+    margin: 9px 0 10px;
+    color: var(--ink);
+    font-size: clamp(27px, 3.2vw, 40px);
+    line-height: 1.2;
+}
+
+.section-heading p {
+    margin: 0;
+    color: #68766e;
+    font-size: 15px;
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e8ede7;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(24, 63, 50, .07);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 34px rgba(24, 63, 50, .12);
+}
+
+.feature-card > img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    flex: 0 0 230px;
+    object-fit: cover;
+}
+
+.feature-card .card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+}
+
+.feature-card .card-body > p {
+    color: #68766e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.feature-card .card-body > .card-link,
+.feature-card .card-body > .d-flex {
+    margin-top: auto;
+}
+
+.feature-card h5 {
+    color: var(--ink);
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.mini-label {
+    display: inline-block;
+    color: var(--leaf);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.card-link {
+    color: var(--forest-2);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.card-link:hover {
+    color: var(--leaf);
+}
+
+.icon-tile {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 18px;
+    place-items: center;
+    color: var(--forest-2);
+    background: var(--sage);
+    border-radius: 12px;
+    font-size: 18px;
+}
+
+.empty-state {
+    padding: 38px 24px;
+    color: #68766e;
+    text-align: center;
+    background: #fff;
+    border: 1px dashed #cbd8ca;
+    border-radius: 16px;
+}
+
+.empty-state > i {
+    margin-bottom: 12px;
+    color: var(--leaf);
+    font-size: 30px;
+}
+
+.empty-state strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--ink);
+    font-size: 17px;
+}
+
+.empty-state div {
+    font-size: 13px;
+}
+
+/* Tentang desa */
+.about-section {
+    padding: clamp(48px, 7vw, 84px) 20px;
+}
+
+.about-container {
+    width: min(100%, 1200px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 64px);
+}
+
+.about-image {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 18px;
+    background: var(--sage);
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.about-text h2 {
+    margin: 0 0 16px;
+    color: var(--ink);
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.25;
+}
+
+.about-text p {
+    color: #68766e;
+}
+
+.about-text a {
+    display: inline-block;
+    color: var(--forest-2);
+    font-weight: 700;
+}
+
+/* Galeri: rasio gambar konsisten dan tidak melebar mengikuti ukuran asli */
+.gallery-card {
+    height: 100%;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e8ede7;
+    border-radius: 16px;
+    box-shadow: 0 8px 26px rgba(24, 63, 50, .07);
+}
+
+.gallery-wrap {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    background: #e8eee5;
+}
+
+.gallery-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .35s ease;
+}
+
+.gallery-card:hover .gallery-img {
+    transform: scale(1.04);
+}
+
+.gallery-card-content {
+    padding: 17px 19px 19px;
+}
+
+.gallery-card-content h2 {
+    margin: 0 0 7px;
+    color: var(--ink);
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.gallery-card-content p {
+    margin: 0;
+    color: #718078;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Galeri ringkas yang tampil di beranda */
+.section-pad.soft .gallery-wrap {
+    height: 220px;
+    border-radius: 14px;
+}
+
+.section-pad.soft .gallery-wrap + h6 {
+    color: var(--ink);
+    font-weight: 700;
+}
+
+/* Panel ajakan reservasi */
+.quote-panel {
+    padding: clamp(26px, 5vw, 54px);
+    color: #fff;
+    background: linear-gradient(115deg, #183f32, #285c47);
+    border-radius: 20px;
+}
+
+.quote-panel .eyebrow {
+    color: #c7ddc5;
+}
+
+.quote-panel h2 {
+    color: #fff;
+    line-height: 1.25;
+}
+
+.quote-panel p {
+    color: rgba(255, 255, 255, .82);
+}
+
+/* Footer */
+.site-footer {
+    color: #dce7dd;
+    background: #15382d;
+}
+
+.site-footer a {
+    display: block;
+    width: fit-content;
+    margin: 8px 0;
+    color: #dce7dd;
+    font-size: 13px;
+}
+
+.site-footer a:hover {
+    color: #fff;
+}
+
+.site-footer h6 {
+    margin-bottom: 15px;
+    color: #fff;
+    font-weight: 800;
+}
+
+.footer-brand {
+    color: #fff !important;
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px !important;
+    font-weight: 800;
+}
+
+.footer-copy,
+.footer-note {
+    color: #b8c9bd;
+    font-size: 13px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .15);
+    color: #b8c9bd;
+    font-size: 12px;
+}
+
+/* Responsif */
+@media (max-width: 767.98px) {
+    .container {
+        width: min(100% - 30px, 1200px);
+    }
+
+    .about-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .about-image img {
+        height: 260px;
+    }
+
+    .feature-card > img {
+        height: 215px;
+        flex-basis: 215px;
+    }
+
+    .gallery-wrap {
+        height: 220px;
+    }
+
+    .section-pad {
+        padding: 54px 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .about-section {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+}
